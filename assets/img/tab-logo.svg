@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Sinner Webdesign</title>
+  <rect x=".5" y=".5" width="15" height="14" rx="2" fill="#FFFFFF"/>
+  <rect x=".5" y=".5" width="15" height="14" rx="2" stroke="#0B1424"/>
+  <path d="M.5 3.5H15.5" stroke="#0B1424"/>
+  <g fill="#0B1424"><circle cx="2.5" cy="2" r="0.55"/><circle cx="4.5" cy="2" r="0.55"/><circle cx="6.5" cy="2" r="0.55"/></g>
+  <path d="M10.80 6.92L7.99 5.10L5.20 6.98V8.20L10.80 9.78V10.88L7.99 12.70L5.20 10.79" stroke="#0B1424" stroke-width="1.3"/>
+  <path d="M3.15 7.5L1.95 8.9L3.15 10.3M12.85 7.5L14.05 8.9L12.85 10.3" stroke="#0B1424" stroke-width="0.9"/>
+  <path d="M11 10.4V15.9L12.7 14.3L15.4 14Z" fill="#0B1424" stroke="#FFFFFF" stroke-width="1.5" paint-order="stroke"/>
+</svg>

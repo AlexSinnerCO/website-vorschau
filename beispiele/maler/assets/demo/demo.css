@@ -1,0 +1,9 @@
+/* Kennzeichnung fuer Beispielprojekte von Sinner Webdesign */
+.demo-leiste{position:relative;z-index:70;display:flex;flex-wrap:wrap;gap:2px 18px;justify-content:center;margin:0;padding:9px 16px;max-width:none;background:#0D1220;color:#F6F6F3;font:500 14px/1.45 "IBM Plex Sans","Segoe UI",system-ui,sans-serif;text-align:center}
+.demo-leiste a{display:inline-block;padding:3px 0;color:#fff;text-underline-offset:3px}
+.demo-dialog{max-width:min(420px,calc(100vw - 32px));border:0;border-radius:6px;padding:28px;background:#fff;color:#0D1220;font:400 17px/1.55 "IBM Plex Sans","Segoe UI",system-ui,sans-serif}
+.demo-dialog::backdrop{background:rgba(13,18,32,.6)}
+.demo-dialog p{margin:0 0 20px;color:inherit}
+.demo-dialog strong{display:block;font-size:20px;margin-bottom:6px;color:inherit}
+.demo-dialog button{font:inherit;font-weight:600;min-height:48px;padding:0 24px;border:0;border-radius:4px;background:#0D1220;color:#fff;cursor:pointer}
+.im-fenster .demo-leiste{display:none}
