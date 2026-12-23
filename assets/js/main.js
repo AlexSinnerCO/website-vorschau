@@ -22,10 +22,11 @@
   var zug = $('[data-zug]');
   if (zug) {
     var flaeche = $('.fenster__bild', zug), regler = $('.regler', zug), schmal = window.matchMedia('(max-width: 47.99em)'), x = 65, lauf = 0, beruehrt = false, griff = null;
-    var start = function () { return schmal.matches ? 41 : 65; };        // die Kante geht genau durch den First des Hauses
+    var start = function () { return schmal.matches ? 38 : 65; };        // die Kante geht genau durch den First des Hauses
     var setze = function (v) {
       x = Math.min(100, Math.max(0, v)); var b = flaeche.clientWidth, k = x / 100 * b;
-      zug.classList.toggle('am-rand', k < 151 || k > b - 111);        // die Woerter bleiben lesbar stehen, der Strich dazwischen nur, solange er zur Kante passt
+      var links = schmal.matches ? 124 : 152, rechts = schmal.matches ? 100 : 112;
+      zug.classList.toggle('am-rand', k < links - 1 || k > b - rechts + 1);        // die Woerter bleiben lesbar stehen, der Strich dazwischen nur, solange er zur Kante passt
       zug.style.setProperty('--x', x + '%'); regler.value = Math.round(x);
       regler.setAttribute('aria-valuetext', Math.round(x) + ' Prozent Plan, ' + (100 - Math.round(x)) + ' Prozent Website');
     };
